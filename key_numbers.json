@@ -1,0 +1,22 @@
+{
+  "raw": 10051,
+  "tx": 9969,
+  "rev": 1209726.38,
+  "profit": 476139.47,
+  "branches": 100,
+  "cities": 98,
+  "novdec": 55.146934,
+  "peak": 61.497923,
+  "top2": 80.905152,
+  "weekend_up": 6.366563637376865,
+  "ewallet_branches": 75,
+  "ewallet_rating": 6.43517,
+  "card_rating": 5.29035,
+  "cash_rating": 5.03528,
+  "cash_morning": 40.5367,
+  "cash_evening": 4.1189,
+  "top20_branches": 36.206052,
+  "declined": 42,
+  "total_change": 6.83287,
+  "best_day": "Saturday"
+}
